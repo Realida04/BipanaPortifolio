@@ -3,14 +3,14 @@
 export const profile = {
   name: "Bipana Pariyar",
   firstName: "Bipana",
-  role: "Frontend Software Engineer",
+  role: "Software Engineer",
   location: "Kathmandu, Nepal",
   availability: "Open to  Work",
   email: "bipanapariyar04@gmail.com",
   resume: "/bipanaPariyarResume.pdf",
   link: "https://inspireuvic.org/project/team-genesis-mcds/",
   intro:
-    "I'm a frontend developer and designer. I love designing in Figma and build in React and Next.js, turning ideas into responsive, user-friendly web apps.",
+    "I'm a  Developer and Designer. I love designing in Figma and build in React and Next.js, turning ideas into responsive, user-friendly web apps.",
   socials: [
     { label: "GitHub", href: "https://github.com/Realida04" },
     { label: "LinkedIn", href: "https://www.linkedin.com/in/bipanapariyar" },
@@ -165,15 +165,17 @@ export const journey = [
   },
   {
     period: "Jan 2024 — Dec 2024",
-    title: "Admin Assistant",
-    org: "Focus",
-    body: "Managed administrative tasks, coordinated schedules, and supported team operations, enhancing organizational efficiency and communication within the company.",
-  },
+    title: "Admin & Finance Assistant",
+    org: "Minority Focus",
+    body: ["Supported day-to-day administration and management tasks, including reception and communication. ", 
+       "Assisted with finance-related administrative work and learned company management processes. ",
+       "Maintained professional conduct and upheld the company's values while working as part of the team.",
+]},
   {
     period: "2022 — 2026",
     title: "Bachelor in Information Technology",
     org: "Purbanchal University",
-    body: "I am currently pursuing a Bachelor's degree in Information Technology.",
+    body: "I have completed my Bachelor's degree at Purbanchal University majoring in Information Technology.",
   },
 ];
 

@@ -21,7 +21,7 @@ export default function Hero() {
           </h1>
 
           <p className="hero-lead reveal" style={{ "--d": "160ms" } as React.CSSProperties}>
-           <b>Frontend Developer</b>  and a <b>Designer</b> who loves building reponsive, user friendly and visually appealing web applications. 
+           <b>Developer</b>  and a <b>Designer</b> who loves building reponsive, user friendly and visually appealing web applications. 
             
           </p>
 
