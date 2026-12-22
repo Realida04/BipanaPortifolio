@@ -28,9 +28,12 @@ export const profile = {
 
 export const marquee = [
   "React.js",
-  "Next.js",
+  "Next.js (App Router)",
+  "C#",
   "TypeScript",
   "Tailwind CSS",
+  "Azure Database",
+  "SQL",
   "Figma",
   ".NET",
   "HTML/CSS",
@@ -137,11 +140,11 @@ export const principles = [
 export const skills = [
   {
     group: "Languages",
-    items: ["HTML5", "CSS3", "JavaScript", "TypeScript"],
+    items: ["C#", "JavaScript", "TypeScript"],
   },
   {
     group: "Frameworks & Tools",
-    items: ["React.js", "Next.js (App Router)", "Tailwindcss", "Figma"]
+    items: ["React.js, Next.js (App Router)", "Tailwindcss", "Figma", ".NET"]
   },
   
   {
@@ -151,7 +154,7 @@ export const skills = [
   
   {
     group: "Learning & Exposure",
-    items: [".NET", "python"],
+    items: ["RAG", "LLM", "python"],
   },
 ];
 
