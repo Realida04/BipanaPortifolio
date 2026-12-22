@@ -47,7 +47,7 @@ export type Project = {
   live: string;
   code?: string;
   tint: "sage" | "lilac" | "peach" | "blush";
-  mock: MockVariant;
+
 };
 
 export const projects: Project[] = [
@@ -85,21 +85,21 @@ export const projects: Project[] = [
       //   mock: "system",
       // },
   {
-    title: "Jadoo",
-    kicker: " Static Travel Website ",
+    title: "Blood Donor Management System",
+    kicker: "Every Drop Matters ",
     description:
-      "Discover amazing destinations, explore new cultures, and create unforgettable memories. Your next adventure starts here!",
+      "The Project's main aim to provide blood during Emerginecies. The receiver who wants blood can request the blood and the admin approves it.",
 
  
-    stack: ["Next.js", "Tailwind.css"],
+    stack: ["React.js", "Tailwind.css", ".NET", "Azure Database", "SQL"],
     highlights: [
       // "Shared-element page transitions with zero layout shift",
       // "Checkout completion improved in usability tests",
     ],
-    live: "https://github.com/Realida04/TravelWebsite",
+    live: "https://github.com/Realida04/BDMS",
     code: "#",
     tint: "peach",
-    mock: "travel",
+
   },
   {
     title: "Order.UK",
@@ -115,7 +115,7 @@ export const projects: Project[] = [
     live: "https://github.com/Realida04/E-Commerce-Website",
     code: "#",
     tint: "blush",
-    mock: "notes",
+  
   },
 ];
 

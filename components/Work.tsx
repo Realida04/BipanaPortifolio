@@ -1,6 +1,6 @@
 import { projects } from "@/data/content";
 import SectionHeader from "./SectionHeader";
-import Mockup from "./Mockup";
+// import Mockup from "./Mockup";
 
 export default function Work() {
   return (
@@ -21,10 +21,10 @@ export default function Work() {
           {projects.map((p, i) => (
             <article key={p.title} className="project">
               <div
-                className="project-media reveal"
+                // className="project-media reveal"
                 style={{ "--tint": `var(--tint-${p.tint})` } as React.CSSProperties}
               >
-                <Mockup variant={p.mock} />
+                {/* <Mockup variant={p.mock} /> */}
               </div>
 
               <div className="project-info reveal" style={{ "--d": "120ms" } as React.CSSProperties}>

@@ -791,15 +791,27 @@ svg {
    ========================================================================== */
 
 .projects {
-  display: flex;
-  flex-direction: column;
-  gap: clamp(72px, 10vw, 130px);
+  /* display: flex;
+  flex-direction:row;
+  justify-content: space-between;
+  align-items: center;
+ padding: auto;
+  gap: clamp(72px, 10vw, 130px); */
+
+   display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 50px;
 }
 .project {
-  display: grid;
+  display: flex;
   grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
   gap: clamp(32px, 5vw, 72px);
   align-items: center;
+ background: var(--card);
+  transition: transform 0.5s var(--ease), box-shadow 0.5s var(--ease), background-color 0.4s;
+  border-radius: 20;
+  gap:10px;
+  padding: 30px;
 }
 .project:nth-child(even) .project-media {
   order: 2;
